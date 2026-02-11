@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deva Prasath S | Mechatronics Engineer</title>
+
+<style>
+
+/* ===============================
+   ROOT VARIABLES
+=================================*/
+:root{
+    --bg:#f4f6f9;
+    --sidebar:#ffffff;
+    --accent:#2563eb;
+    --accent-soft:#e0ecff;
+    --text:#111827;
+    --muted:#6b7280;
+    --card:#ffffff;
+    --shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    display:flex;
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* ===============================
+   SIDEBAR
+=================================*/
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:var(--sidebar);
+    padding:40px 25px;
+    position:fixed;
+    border-right:1px solid #e5e7eb;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.sidebar h2{
+    color:var(--accent);
+    margin-bottom:40px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin-bottom:20px;
+}
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:var(--muted);
+    font-weight:500;
+    transition:0.3s;
+}
+
+.sidebar ul li a:hover{
+    color:var(--accent);
+}
+
+/* ===============================
+   MAIN CONTENT
+=================================*/
+.main{
+    margin-left:260px;
+    width:100%;
+}
+
+section{
+    padding:90px 10%;
+}
+
+/* ===============================
+   HERO SECTION
+=================================*/
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:100vh;
+}
+
+.hero-text h1{
+    font-size:3.2rem;
+}
+
+.hero-text span{
+    color:var(--accent);
+}
+
+.hero-text p{
+    margin-top:20px;
+    color:var(--muted);
+    max-width:500px;
+}
+
+.profile-card{
+    width:300px;
+    background:var(--card);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    text-align:center;
+}
+
+.profile-circle{
+    width:120px;
+    height:120px;
+    background:var(--accent-soft);
+    border-radius:50%;
+    margin:0 auto 20px auto;
+}
+
+/* ===============================
+   CARDS
+=================================*/
+.card{
+    background:var(--card);
+    padding:35px;
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* ===============================
+   GRID
+=================================*/
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+/* ===============================
+   SKILL BOX STYLE
+=================================*/
+.skill-box{
+    background:var(--accent-soft);
+    padding:20px;
+    border-radius:15px;
+    font-weight:500;
+    color:var(--accent);
+    text-align:center;
+}
+
+/* ===============================
+   PROJECT STYLE
+=================================*/
+.project{
+    border-left:5px solid var(--accent);
+}
+
+/* ===============================
+   FOOTER
+=================================*/
+footer{
+    padding:40px 10%;
+    text-align:center;
+    color:var(--muted);
+}
+
+/* ===============================
+   RESPONSIVE
+=================================*/
+@media(max-width:900px){
+    .sidebar{
+        display:none;
+    }
+    .main{
+        margin-left:0;
+    }
+    .hero{
+        flex-direction:column;
+        gap:40px;
+        text-align:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===============================
+     SIDEBAR
+=================================-->
+<div class="sidebar">
+<div>
+<h2>Deva Prasath S</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+
+<p style="font-size:0.9rem;color:var(--muted);">
+Mechatronics Engineer<br>
+Kumaraguru College of Technology
+</p>
+</div>
+
+<!-- ===============================
+     MAIN CONTENT
+=================================-->
+<div class="main">
+
+<section class="hero">
+<div class="hero-text">
+<h1>Hello, I'm <span>Deva Prasath S</span></h1>
+<p>
+Mechatronics Engineer passionate about automation, PLC systems,
+machine design, and programming using C++ and Python.
+I focus on building real-world engineering solutions.
+</p>
+</div>
+
+<div class="profile-card">
+<div class="profile-circle"></div>
+<h3>Mechatronics Engineer</h3>
+<p style="color:var(--muted);margin-top:10px;">
+Problem Solver • Adaptable • Analytical
+</p>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="grid">
+<div class="card">
+<p>
+I am currently pursuing Mechatronics Engineering at
+Kumaraguru College of Technology.
+I have strong interest in automation, embedded systems,
+and mechanical system analysis.
+</p>
+</div>
+
+<div class="card">
+<h3>Core Interests</h3>
+<p>
+• Industrial Automation<br>
+• PLC Programming<br>
+• Machine Element Design<br>
+• Strength of Materials Testing
+</p>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Technical Skills</h2>
+
+<div class="grid">
+<div class="skill-box">C++ Programming</div>
+<div class="skill-box">Python Programming</div>
+<div class="skill-box">PLC Systems</div>
+<div class="skill-box">Machine Design</div>
+<div class="skill-box">Strength of Materials</div>
+<div class="skill-box">Adaptability</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="grid">
+<div class="card project">
+<h3>PLC Based Vending Machine</h3>
+<p>
+Developed an automated vending system using PLC logic,
+sensors, and actuators to simulate industrial automation processes.
+</p>
+</div>
+
+<div class="card project">
+<h3>Strength of Material Testing</h3>
+<p>
+Performed tensile and bending tests to evaluate mechanical properties
+of materials and analyze stress-strain relationships.
+</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="card" style="max-width:500px;">
+<form>
+<input type="text" placeholder="Your Name"
+style="width:100%;padding:14px;margin-bottom:15px;border-radius:10px;border:1px solid #e5e7eb;">
+
+<input type="email" placeholder="Email"
+style="width:100%;padding:14px;margin-bottom:15px;border-radius:10px;border:1px solid #e5e7eb;">
+
+<textarea rows="4" placeholder="Message"
+style="width:100%;padding:14px;margin-bottom:15px;border-radius:10px;border:1px solid #e5e7eb;"></textarea>
+
+<button style="padding:12px 25px;background:var(--accent);color:white;border:none;border-radius:30px;cursor:pointer;">
+Send Message
+</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 Deva Prasath S • Mechatronics Engineer
+</footer>
+
+</div>
+
+</body>
+</html>
